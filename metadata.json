@@ -1,0 +1,6 @@
+{
+  "name": "TARS Mini",
+  "description": "A standalone, lightweight desktop robot companion inspired by TARS with mechanical articulation, procedural movement, personality-driven behaviors, and interactive physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
